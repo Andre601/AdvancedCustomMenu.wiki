@@ -4,19 +4,13 @@ This wiki will help you on how to create a menu and adding stuff like items with
 
 ### First steps
 * [Creating a menu](Creating-a-menu)
-  * [Title](Creating-a-menu#Title)
-  * [Menu-Item](Creating-a-menu#Menu-Item)
-  * [Menu-types](Creating-a-menu#Menu-types)
-  * [Open-commands](Creating-a-menu#Open-commands)
-* [Items](Items)
-  * [Adding a Item](Items)
-  * [Itemname, amount and meta](Items)
-  * [Slots](Items)
-  * [Frames](Items)
-    * [What is a "frame"?](Items)
-    * [Set a Item](Items)
-    * [Set a displayname](Items)
-    * [Set a Lore](Items)
+  * [Title](Creating-a-menu#title)
+  * [Frame-Delay](Creating-a-menu#frame-delay)
+  * [Type](Creating-a-menu#type)
+  * [Rows](Creating-a-menu#rows)
+  * [Commands](Creating-a-menu#commands)
+  * [Menu-Item](Menu-Item)
+  * [Items](Items)
 
 ### Advanced Setup
 * [Click-Handler](Click-Handler)
