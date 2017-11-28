@@ -7,18 +7,13 @@ Title:
 - '&2Title #1'
 - '&aTitle #2'
 Frame-Delay: 20
-Menu-Item:
- <See options below>
 Type: 'chest'
 Rows: 4
 Commands: 'example; ex'
+Menu-Item:
+ <Go to the page "Menu-Item">
 Items:
-  FirstItem:
-    Slot: 1
-    Frame-Delay: 20
-    Frames:
-      '1':
-        <See Frame-options below>
+  <Go to the page "Items">
 ```
 Let's break this down to the different sections.
 
