@@ -1,6 +1,6 @@
 This page will explain you, how to create a basic menu with items.
 
-## Example
+## Example  
 This example here shows a basic menu, with one item:  
 ```yaml
 Title:
@@ -23,9 +23,9 @@ Items:
 Let's break this down to the different sections.
 
 ## Title
-| Required? | Type   |
-| --------- | ------ |
-| Yes       | String |
+| Required? | Type              | Supports Placeholders? |
+| --------- | ----------------- | ---------------------- |
+| No        | String/Stringlist | Yes (All)              |
 
 This section is for setting the title of the menu.  
 You can set only one text, or multiple ones:
@@ -41,49 +41,13 @@ Menu-Title:
 - 'Title 2'
 ```
 ## Frame-Delay
-| Required? | Type    |
-| --------- | ------- |
-| Yes       | Integer |
+| Required? | Type    | Supports Placeholders? |
+| --------- | ------- | ---------------------- |
+| No        | Integer | No                     |
 
 This section let's you set the delay (in ticks) in which the menu-title will switch trhough the titles.  
 This option is disabled, if only one title is available.
 
-## Menu-Item  
-| Required? | Type            |
-| --------- | --------------- |
-| No        | Section of Keys |
-
-That's the place, where you can set a Item, to open the menu.  
-You can set the following options:
-
-### Item  
-| Required? | Type   |
-| --------- | ------ |
-| Yes       | String |  
-
-Set the item here. The format is `<Itemname>:[Data]:[Amount]`  
-Data and Amount are optional.  
-----
-
-### Name  
-| Required? | Type   |
-| --------- | ------ |
-| Yes       | String |
-
-Set the displayname of the Item.  
-Make sure, to put the string in `''`  
-----
-
-### Lore  
-| Required? | Type       |
-| --------- | ---------- |
-| No        | Stringlist |
-
-A list of text, that should be displayed in the Itemlore.  
-The format is:  
-```yaml
-Lore:
-- 'Line 1'
-- 'Line 2'
-```
----- 
+## Menu-Item
+There are so many options, that this is in another page.  
+Click [here](Menu-Item) to get to the page!
