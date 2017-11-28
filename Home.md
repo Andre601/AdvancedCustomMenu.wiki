@@ -3,12 +3,12 @@ Welcome to the wiki of **AdvancedCustomMenu+**!
 This wiki will help you on how to create a menu and adding stuff like items with different names, lores, enchantments, commands, ect.
 
 ### First steps
-* [Creating a menu](Creating a menu)
-  * [Adding a title](Creating a menu#Adding a title)
-  * [Set a Menu-Item](Creating a menu#Set a Menu-Item)
-  * [Menu-types](Creating a menu#)
-  * [Open-commands](Creating a menu#)
-* Items(Items)
+* [Creating a menu](Creating-a-menu)
+  * [Title](Creating-a-menu#Title)
+  * [Menu-Item](Creating-a-menu#Menu-Item)
+  * [Menu-types](Creating-a-menu#Menu-types)
+  * [Open-commands](Creating-a-menu#Open-commands)
+* [Items](Items)
   * [Adding a Item](Items)
   * [Itemname, amount and meta](Items)
   * [Slots](Items)
