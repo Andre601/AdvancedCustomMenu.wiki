@@ -15,7 +15,15 @@ Menu-Item:
 Items:
   <Go to the page "Items">
 ```
-Let's break this down to the different sections.
+## Summary
+* [Title](#title)
+* [Frame-Delay](#frame-delay)
+* [Type](#type)
+* [Rows](#rows)
+* [Commands](#commands)
+* [Auto-Close](#auto-close)
+* [Menu-Item](#menu-item)
+* [Items](#items)
 
 ## Title
 | Required? | Type              | Supports Placeholders? |
@@ -84,6 +92,8 @@ Amount in ticks, after the menu should be closed automaticly.
 The default value is 0 (disabled).  
 It does NOT reset, if a player clicks on a item.
 
-## Menu-Item
-There are so many options, that this is in another page.  
-Click [here](Menu-Item) to get to the page!
+## Menu-Item  
+[Go to the Menu-Item page!](Menu-Item)
+
+## Items
+[Go to the Items page!](Items)
