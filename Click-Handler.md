@@ -21,6 +21,8 @@ Click-Handler:
 Same like [\<UNIQUEID>](Items#uniqueid) in the Items-page.  
 Make sure to use `' '` if you only use numbers.
 
+If you want use different actions for different clicks (See [Click-Type](#click-type) for infos), you need to make a new unique-id.
+
 ---
 ## Click-Type
 | Required? | Type   | Supports Placeholders? |
@@ -84,9 +86,9 @@ Set a price that the player needs to pay, to perform the action(s).
 
 ---
 ## Price-Message
-| Required? | Type   | Supports Placeholders? | Needs       | Default                  |
-| --------- | ------ | ---------------------- | ----------- | ------------------------ |
-| No        | String | Yes                    | A price set | [Config-message](Config) |
+| Required? | Type       | Supports Placeholders? | Needs       | Default                  |
+| --------- | ---------- | ---------------------- | ----------- | ------------------------ |
+| No        | Stringlist | Yes                    | A price set | [Config-message](Config) |
 
 Sends a message, if the player doesn't have enouth money.  
 `%price%` will display the price to pay.
@@ -101,9 +103,9 @@ Set a amount of points that the player needs to pay, to perform the action(s).
 
 ---
 ## Points-Message
-| Required? | Type   | Supports Placeholders? | Needs       | Default                  |
-| --------- | ------ | ---------------------- | ----------- | ------------------------ |
-| No        | String | Yes                    | A price set | [Config-message](Config) |
+| Required? | Type       | Supports Placeholders? | Needs       | Default                  |
+| --------- | ---------- | ---------------------- | ----------- | ------------------------ |
+| No        | Stringlist | Yes                    | A price set | [Config-message](Config) |
 
 Sends a message, if the player doesn't have enouth points.  
 `%points%` will display the points to pay.
@@ -119,9 +121,9 @@ You can use normal numbers for experience or add a *L* (example: `10L`) for leve
 
 ---
 ## Experience-Message
-| Required? | Type   | Supports Placeholders? | Default                  |
-| --------- | ------ | ---------------------- | ------------------------ |
-| No        | String | Yes                    | [Config-message](Config) |
+| Required? | Type       | Supports Placeholders? | Default                  |
+| --------- | ---------- | ---------------------- | ------------------------ |
+| No        | Stringlist | Yes                    | [Config-message](Config) |
 
 Sends a message, if the player doesn't have enouth experience.  
 `%experience%` will display the experience to pay.
@@ -130,17 +132,57 @@ Sends a message, if the player doesn't have enouth experience.
 ## Permission
 | Required? | Type   | Supports Placeholders? |
 | --------- | ------ | ---------------------- |
-| No        | String | No                     |
+| No        | String | Yes                    |
 
 Set a permission, that the player need to have, to perform the action(s).  
 Use a `-` in fron of the permission to NOT require it. (Example: `-some.permission`)
 
 ---
 ## Permission-Message
-| Required? | Type   | Supports Placeholders? | Default                         |
-| --------- | ------ | ---------------------- | ------------------------------- |
-| No        | String | Yes                    | Default "No Permission" message |
+| Required? | Type       | Supports Placeholders? | Default                         |
+| --------- | ---------- | ---------------------- | ------------------------------- |
+| No        | Stringlist | Yes                    | Default "No Permission" message |
 
 Sends a message, if the player doesn't have the required permission.
+
+---
+## Delay
+| Required? | Type    | Supports Placeholders? |
+| --------- | ------- | ---------------------- |
+| No        | Integer | No                     |
+
+Set a delay (cooldown) for clicking on the item.
+
+---
+## Delay-Message
+| Required? | Type       | Supports Placeholders? |
+| --------- | ---------- | ---------------------- |
+| No        | Stringlist | Yes                    |
+
+Sends a message, if the cooldown is still active.
+
+You can use the following special placeholders in the message:
+* **{hoursleft}**: Returns the amount of hours left
+* **{minutesleft}**: Returns the amount of minutes left
+* **{secondsleft}**: Returns the amount of seconds left
+
+---
+## Sounds
+| Required? | Type     | Supports Placeholders? |
+| --------- | -------- | ---------------------- |
+| No        | Key list | No                     |
+
+Plays a sound under specific circumstances.  
+The format is `[Sound]:<volume>:<pitch>`
+
+Volume and Pitch can be a double (Example: 0.3 or 0.7)
+
+1.9+ Sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)!  
+Sounds for 1.8 can be found [here](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)!
+
+There are three different types:
+* **Basic**: Plays the sound on every click
+* **Success**: Plays the sound, if the click-handlers where successful
+* **Failed**: Plays the sound, if the click-handler has failes
 
 ---
