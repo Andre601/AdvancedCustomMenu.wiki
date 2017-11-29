@@ -11,7 +11,21 @@ Click-Handler:
     Close: true
 ```
 ## Summary
-
+* [\<UNIQUEID>](#uniqueid)
+* [Shift](#shift)
+* [Commands](#commands)
+* [Close](#close)
+* [Price](#price)
+* [Price-Message](#price-message)
+* [Points](#points)
+* [Points-Message](#points-message)
+* [Experience](#experience)
+* [Experience-Message](#experience-message)
+* [Permission](#permission)
+* [Permission-Message](#permission-message)
+* [Delay](#delay)
+* [Delay-Message](#delay-message)
+* [Sounds](#sounds)
 
 ## \<UNIQUEID>
 | Required? | Type   | Supports Placeholders? |
@@ -38,7 +52,7 @@ You can use:
 * **Middle**: Player must middle click (mouse wheel)
 
 ---
-## Banner-Pattern
+## Shift
 | Required? | Type    | Supports Placeholders? |
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
