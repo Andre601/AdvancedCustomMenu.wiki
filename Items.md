@@ -8,12 +8,14 @@ Items:
     Frame-Delay: 20
     Frames:
       <UNIQUEID>
-        Name: '&aName of item'
-        Item: 'wool'
-        Lore:
-        - '&7Lore'
+        <See the Frames-page for more info>
 ```
-# Items
+## Summary
+* [\<UNIQUEID>](#uniqueid)
+* [Slot](#slot)
+* [Frame-Delay](#frame-delay)
+* [Frames](#frames)
+
 ## \<UNIQUEID>
 | Required? | Type   | Supports Placeholders? |
 | --------- | ------ | ---------------------- |
