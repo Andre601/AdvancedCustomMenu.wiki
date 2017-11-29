@@ -1,7 +1,6 @@
 This page will explain you, how to create a basic menu with items.
 
-## Example  
-This example here shows a basic menu, with one item:  
+## Example
 ```yaml
 Title:
 - '&2Title #1'
