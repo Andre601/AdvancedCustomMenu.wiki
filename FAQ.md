@@ -14,5 +14,5 @@ A list of item/material-names can be found [here](https://hub.spigotmc.org/javad
 You probably use a 1.9+ sound-name on a 1.8 server (or vise-versa)  
 The sound-names have changed with 1.9.
 
-Sounds for 1.8: **[Here](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)**
+Sounds for 1.8: **[Here](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)**  
 Sounds for 1.9+: **[Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
