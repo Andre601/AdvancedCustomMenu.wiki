@@ -1,6 +1,6 @@
 The click-handler lets you add different actions/commands to a item.
 
-Example:
+## Example:
 ```yaml
 Click-Handler:
   <UNIQUEID>:
