@@ -1,3 +1,4 @@
+* [Home]()
 ### First steps
 * [Config.yml](Config)
 * [Creating a menu](Creating-a-menu)
