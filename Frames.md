@@ -19,6 +19,16 @@ Items:
         Lore:
         - '&4I am Red!'
 ```
+## Summary
+* [\<UNIQUEID>](#uniqueid)
+* [Item](#item)
+* [Lore](#lore)
+* [Enchantments](#enchantments)
+* [Hide-Flags](#hide-flags)
+* [Skull-Owner](#skull-owner)
+* [Egg-Type](#egg-type)
+* [Color](#color)
+* [Banner-Pattern](#banner-pattern)
 
 ## \<UNIQUEID>
 | Required? | Type   | Supports Placeholders? |
