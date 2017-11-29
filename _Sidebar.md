@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/Andre601/AdvancedCustomMenu/wiki)
 ### First steps
 * [Config.yml](Config)
 * [Creating a menu](Creating-a-menu)
