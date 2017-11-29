@@ -1,7 +1,7 @@
 A "frame" is one item.  
 You can animate items (switch between different ones), by making multiple frames in the same Item-section.
 
-For example:
+## Example
 ```yaml
 Items:
   Wool: #This needs to be a unique name
