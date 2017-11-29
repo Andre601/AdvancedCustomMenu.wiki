@@ -8,6 +8,7 @@ This wiki will help you on how to create a menu and adding stuff like items with
 * [Creating a menu](Creating-a-menu): Want to know, how to make a menu? Here's the page!
   * [Menu-Item](Menu-Item): Everything about the Menu-Item.
   * [Items](Items): The Soul of a menu are the Items! Learn here everything about them!
+  * [Frames](Frames): This let you "animate" the items!
 
 ### Advanced Setup
 * [Click-Handler](Click-Handler)
