@@ -1,5 +1,14 @@
 Here are some examples of different menus!
 
+##Summary
+* [Default-Files](#default-files)
+  * [Example](#example)
+  * [Tech](#tech)
+* [Animated Item](#animated-item)
+* [Animated Title](#animated-title)
+* [NBT-Items](#nbt-items)
+* [Placeholders](#placeholders)a
+
 ## Default-Files
 ### Example
 ```yaml
