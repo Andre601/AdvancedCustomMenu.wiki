@@ -17,7 +17,7 @@ This wiki will help you on how to create a menu and adding stuff like items with
 ### More
 * [Examples](Examples)
   * [Default-Files](Examples#default-files): Default inventory, that the plugin creates on first startup.
-  * [Animated Item](Examples#animated-items): Inventory with an animated item.
+  * [Animated Item](Examples#animated-item): Inventory with an animated item.
   * [Animated Title](Examples#animated-title): Inventory with an animated title.
   * [NBT Items](Examples#nbt-items): Inventory with items, that have special values.
   * [Placeholders](Examples#placeholders): Inventory with items, that have placeholders.
