@@ -1,25 +1,23 @@
-Welcome to the wiki of **AdvancedCustomMenu+**!
+Welcome to the Official wiki of **[AdvancedCustomMenu+](https://www.spigotmc.org/resources/advancedcustommenu.47945/)**!  
+*Huge thanks to Andre_601 for the help on this wiki!*
 
 This wiki will help you on how to create a menu and adding stuff like items with different names, lores, enchantments, commands, ect.
 
 ### First steps
-* [Creating a menu](Creating-a-menu)
-  * [Title](Creating-a-menu#title)
-  * [Frame-Delay](Creating-a-menu#frame-delay)
-  * [Type](Creating-a-menu#type)
-  * [Rows](Creating-a-menu#rows)
-  * [Commands](Creating-a-menu#commands)
-  * [Menu-Item](Menu-Item)
-  * [Items](Items)
+* [Config.yml](Config): That page shows you, what things the config has and how ACM ticks ;)
+* [Creating a menu](Creating-a-menu): Want to know, how to make a menu? Here's the page!
+  * [Menu-Item](Menu-Item): Everything about the Menu-Item.
+  * [Items](Items): The Soul of a menu are the Items! Learn here everything about them!
 
 ### Advanced Setup
 * [Click-Handler](Click-Handler)
-  * [What does a Click-Handler?](Click-Handler)
-  * [Add a Click-Handler](Click-Handler)
 * [View-Handler](View-Handler)
-  * [What does a View-Handler?](View-Handler)
-  * [Add a View-Handler](View-Handler)
 
-### Other
-* [Example-menus](Examples)
-* [FAQ](FAQ)
+### More
+* [Examples](Examples)
+  * [Default-Files](Examples#default-files): Default inventory, that the plugin creates on first startup.
+  * [Animated Item](Examples#animated-items): Inventory with an animated item.
+  * [Animated Title](Examples#animated-title): Inventory with an animated title.
+  * [NBT Items](Examples#nbt-items): Inventory with items, that have special values.
+  * [Placeholders](Examples#placeholders): Inventory with items, that have placeholders.
+* [FAQ](FAQ): I recommend, to read that page, before making a issue.
